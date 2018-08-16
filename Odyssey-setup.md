@@ -68,7 +68,22 @@ then from R
 library(rgdal)
 ```
 
-<aside class="notice">
-test
-</aside>
+It is not tested yet, but a good option might be to specify the modules in `.bashrc`:
 
+```bash
+# .bashrc
+
+# Source global definitions
+if [ -f /etc/bashrc ]; then
+. /etc/bashrc
+fi
+
+# User specific aliases and functions
+source new-modules.sh
+
+module load hdf5/1.10.1-fasrc03 gdal/2.3.0-fasrc01  proj/5.0.1-fasrc01
+module load gcc/7.1.0-fasrc01 R/3.4.2-fasrc02
+
+# replace username with your username.  You may have to change home03 too.
+export R_LIBS_USER=/n/home03/username/apps/R:$R_LIBS_USER
+```
