@@ -40,6 +40,8 @@ devtools::install_github("lhenneman/SplitR")
 
 ## rgdal
 
+The instructions are adapted from https://portal.rc.fas.harvard.edu/apps/modules/rgdal and should be run from a terminal.
+
 ```bash
 mkdir build_temp
 cd build_temp
