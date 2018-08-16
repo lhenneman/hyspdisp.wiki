@@ -111,3 +111,7 @@ module load gcc/7.1.0-fasrc01 R/3.4.2-fasrc02
 # replace username with your username.  You may have to change home03 too.
 export R_LIBS_USER=/n/home03/username/apps/R:$R_LIBS_USER
 ```
+
+# SLURM jobs
+
+TODO
