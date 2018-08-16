@@ -2,6 +2,12 @@ Running hyspdisp on the Harvard Odyssey cluster
 
 # Hysplit
 
+The Hysplit exec folder is:
+
+```bash
+/n/regal/zigler_lab/software/hysplit/trunk/exec
+```
+
 # Installing R packages on Odyssey
 
 Create the folder `apps/R` in your home folder
