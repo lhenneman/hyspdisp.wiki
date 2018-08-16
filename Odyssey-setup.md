@@ -42,6 +42,8 @@ devtools::install_github("lhenneman/SplitR")
 
 The instructions are adapted from https://portal.rc.fas.harvard.edu/apps/modules/rgdal and should be run from a terminal.
 
+To install `rgdal`
+
 ```bash
 mkdir build_temp
 cd build_temp
@@ -52,5 +54,17 @@ wget https://cran.r-project.org/src/contrib/Archive/rgdal/rgdal_1.2-20.tar.gz
 tar xf rgdal_1.2-20.tar.gz
 R CMD INSTALL rgdal --configure-args="--with-proj-share=$PROJ_HOME/share/proj --with-proj-include=$PROJ_HOME/include --with-proj-lib=$PROJ_HOME/lib"
 ```
+To use `rgdal`, from a terminal before starting R:
 
+```bash
+module load hdf5/1.10.1-fasrc03 gdal/2.3.0-fasrc01  proj/5.0.1-fasrc01
+module load gcc/7.1.0-fasrc01 R/3.4.2-fasrc02
+R
+```
+
+then from R
+
+```r
+library(rgdal)
+```
 
