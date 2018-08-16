@@ -32,5 +32,11 @@ export R_LIBS_USER=/n/home03/username/apps/R:$R_LIBS_USER
 
 ## SplitR
 
+In an R session:
+
+```r
+devtools::install_github("lhenneman/SplitR")
+```
+
 ## rgdal
 
