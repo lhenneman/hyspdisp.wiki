@@ -68,3 +68,7 @@ then from R
 library(rgdal)
 ```
 
+<aside class="notice">
+test
+</aside>
+
