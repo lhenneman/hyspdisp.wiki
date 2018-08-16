@@ -44,6 +44,24 @@ In an R session:
 devtools::install_github("lhenneman/SplitR")
 ```
 
+You can test with:
+
+```r
+library(SplitR)
+
+trajectory1 <- 
+  hysplit_trajectory(
+    lat = 42.83752,
+    lon = -80.30364,
+    height = 50,
+    duration = 24,
+    run_period = "2005-02-02",
+    daily_hours = c(0, 12),
+    direction = "forward",
+    met_type = "reanalysis",
+    exec_dir = "/n/regal/zigler_lab/software/hysplit/trunk/exec")
+```
+
 ## rgdal
 
 The instructions are adapted from https://portal.rc.fas.harvard.edu/apps/modules/rgdal and should be run from a terminal.
