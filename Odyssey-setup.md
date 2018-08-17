@@ -116,6 +116,8 @@ export R_LIBS_USER=/n/home03/username/apps/R:$R_LIBS_USER
 
 ## Overview
 
+Information on partitions cane be found at https://www.rc.fas.harvard.edu/resources/running-jobs/.
+
 ## Interactive jobs
 
 ## Batch job
