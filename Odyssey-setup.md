@@ -114,4 +114,9 @@ export R_LIBS_USER=/n/home03/username/apps/R:$R_LIBS_USER
 
 # SLURM jobs
 
-TODO
+## Overview
+
+## Interactive jobs
+
+## Batch job
+
