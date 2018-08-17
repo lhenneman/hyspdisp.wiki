@@ -162,7 +162,7 @@ sbatch --test-only test_batch.sh
 and submit the job with:
 
 ```bash
-sbatch --test-only test_batch.sh
+sbatch test_batch.sh
 ```
 
 
