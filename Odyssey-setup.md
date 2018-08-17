@@ -130,7 +130,7 @@ srun -p bigmem --pty --mem 300g -t 0-06:00  -c 32 -N 2 /bin/bash
 
 ## Batch job
 
-To create a batch job from file `test_batch.R`:
+To create a batch job from file `test_batch.sh`:
 
 ```bash
 #! /usr/bin/env Rscript
@@ -152,6 +152,19 @@ if (Sys.getenv("SLURM_JOB_ID") != "") {
   print(meanDist(my_id))
 }
 ```
+
+You can estimate when the resources will become available with:
+
+```bash
+sbatch --test-only test_batch.sh 
+# sbatch: Job 51033437 to start at 2018-08-17T15:43:16 using 1 processors on holy2a08205
+```
+and submit the job with:
+
+```bash
+sbatch --test-only test_batch.sh
+```
+
 
 
 
