@@ -120,5 +120,13 @@ Information on partitions cane be found at https://www.rc.fas.harvard.edu/resour
 
 ## Interactive jobs
 
+```bash
+# Example: we request a total of 2GB on 2 nodes with 20 cores per node in the shared partition
+srun -p shared  --mem 2g -t 0-06:00 -c 20 -N 2 --pty /bin/bash
+
+# Example: we request a total of 300GB on 2 nodes with 32 cores per node in the bigmem partition
+srun -p bigmem --pty --mem 300g -t 0-06:00  -c 32 -N 2 /bin/bash
+```
+
 ## Batch job
 
